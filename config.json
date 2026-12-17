@@ -72,6 +72,25 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "python-testing-pytest",
+      "title": "Python Testing with pytest",
+      "description": "Writing tests for normal cases, edge cases, parameterized inputs, and exceptions",
+      "path": "assignments/python-testing-pytest",
+      "dueDate": "2026-12-24",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter_code.py",
+          "type": "python"
+        },
+        {
+          "name": "Test Starter",
+          "file": "test_assignment.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
